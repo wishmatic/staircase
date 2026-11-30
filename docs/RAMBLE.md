@@ -116,11 +116,14 @@ I'd like something for me that replaces a chat agent web harness. So something t
 your own agent and talk to it" without the rest of the tooling, and build up other tools as I get to use it. Probably
 memory, image/video generation, web searching tooling, persistence of sessions, on-disk encryption (including of images
 and other files), agent system prompt and tuning changes, possibly reading models lists from different providers,
-providers configs, and subagents.
+providers configs, and subagents. I should also make sure agent queries can run outside of the window, so the app
+can be backgrounded. Websockets?
 
 Next after that, persona management/attachment into the system prompt. Allow system prompt builders to exclude the
 persona template when personas should not be used. The builders should also be nice and user friendly to use, maybe
 with blocks.
+
+Next, maybe user profiles? Authentication as a mandatory feature, on-device encryption (kind of E2EE but not really).
 
 - Local version versus server version.
 
