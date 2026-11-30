@@ -115,5 +115,19 @@ I should look at SillyTavern's popular plugins to see what is possible and the s
 I'd like something for me that replaces a chat agent web harness. So something that for now serves as a simple "define
 your own agent and talk to it" without the rest of the tooling, and build up other tools as I get to use it. Probably
 memory, image/video generation, web searching tooling, persistence of sessions, on-disk encryption (including of images
-and other files), agent system prompt and tuning changes, possibly reading models lists from different providers, 
+and other files), agent system prompt and tuning changes, possibly reading models lists from different providers,
 providers configs, and subagents.
+
+Next after that, persona management/attachment into the system prompt. Allow system prompt builders to exclude the
+persona template when personas should not be used. The builders should also be nice and user friendly to use, maybe
+with blocks.
+
+- Local version versus server version.
+
+This should be deployable as an image as well as as a client. As a server, it exposes a web page and doesn't need to be
+as user-friendly (needless effort) but as a client, it should be a simple .exe or .dmg file, effectively a packaged
+web app. I should look to see if something has surpassed Electron for that, but I must note that it needs to be able
+to run a web service on any platform with or without NodeJS.
+
+This probably means the server needs to be written on NodeJS and I need to start development not from a simple React
+application but from the ground up, lest I need a massive refactor.
