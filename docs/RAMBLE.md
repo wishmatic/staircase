@@ -68,7 +68,7 @@ turn on and off features, with sane defaults already.
 
 - Modes, personas, agents, presets, world, session... there's a lot of moving parts.
 
-We want to limit this as much as we can so we don't overwhelm the user. A mode makes sense. Game mode, RPG mode, 
+We want to limit this as much as we can so we don't overwhelm the user. A mode makes sense. Game mode, RPG mode,
 conversational mode, simple mode make sense as defaults here, and each one of them could have a different set of
 options and features, and probably agents too.
 
@@ -134,3 +134,12 @@ to run a web service on any platform with or without NodeJS.
 
 This probably means the server needs to be written on NodeJS and I need to start development not from a simple React
 application but from the ground up, lest I need a massive refactor.
+
+- Putting it in OpenCode is too much work.
+
+I've tried. A lot of it can be done with plugins, but the challenge is isolation of sessions, which
+cannot easily be solved. Plus the UI won't be as good. Bespoke is the way to go still, and this
+is yet another piece of evidence supporting that.
+
+A general assistant needs things like memory. That means separate memory to worlds, and indeed
+separating databases, right? All things to consider.
